@@ -1,6 +1,6 @@
 {
   "name": "@udk-io/permission-test",
-  "version": "0.0.379",
+  "version": "0.0.380",
   "description": "Dummy package for testing GitHub package publishing",
   "main": "index.js",
   "scripts": {
